@@ -1,0 +1,131 @@
+{
+  "menu_tabs": [
+    { "id": "leave", "name": "Leave Policy", "order": 1, "active": true },
+    { "id": "wfh", "name": "Work From Home", "order": 2, "active": true },
+    { "id": "holidays", "name": "Public Holidays", "order": 3, "active": true },
+    { "id": "basic", "name": "Basic Rules & Guidelines", "order": 4, "active": true },
+    { "id": "ethics", "name": "Work Ethics", "order": 5, "active": true },
+    { "id": "projects", "name": "Project Rules", "order": 6, "active": true },
+    { "id": "contact", "name": "Contact Support", "order": 7, "active": true }
+  ],
+  "policy_content": [
+    {
+      "tab_id": "leave",
+      "order": 1,
+      "type": "table",
+      "title": "Leave Summary Table",
+      "data": [
+        { "type": "Annual Leave", "allocation": "12 Days / Year", "notes": "Available from Day 1; 7-day advance notice required." },
+        { "type": "Sick Leave", "allocation": "6 Days / Year", "notes": "Medical certificate mandatory for 2+ days." },
+        { "type": "Maternity Leave", "allocation": "26 Weeks", "notes": "Full benefits provided as per Telangana S&E Act Sec 24." },
+        { "type": "Paternity Leave", "allocation": "10 Days", "notes": "Post-probation; can be taken in max 2 installments." },
+        { "type": "Bereavement Leave", "allocation": "5 Days", "notes": "For immediate family; 2 days for extended family." },
+        { "type": "Emergency Leave", "allocation": "3 Days / Year", "notes": "Sudden crisis only; manager approval mandatory." },
+        { "type": "Comp-Off", "allocation": "1:1 Ratio", "notes": "Worked on holiday; valid for 30 days only." },
+        { "type": "Public Holidays", "allocation": "12 Fixed Days", "notes": "3 National + 9 State/Festival holidays." }
+      ]
+    },
+    {
+      "tab_id": "leave",
+      "order": 2,
+      "type": "text",
+      "title": "Categorized Leave Details",
+      "items": [
+        { "heading": "a. Annual Leave", "points": [ "Allocation: 12 days per calendar year.", "Proration: For joiners mid-year, leave is credited on a pro-rata basis.", "Approval: Must be applied at least 7 days in advance.", "Lapse: Does NOT carry forward to next year. Use it or lose it by Dec 31." ] },
+        { "heading": "b. Sick Leave", "points": [ "Allocation: 6 days per year.", "Notification: Must notify manager via phone/WhatsApp within 2 hours of start time.", "Evidence: Medical certificate mandatory if leave exceeds 2 consecutive days." ] },
+        { "heading": "c. Maternity Leave", "badge": "STATUTORY", "description": "⚖️ Compliance Note: We adhere to the Maternity Benefit (Amendment) Act, 2017. 26 weeks of paid leave for up to two surviving children.", "points": [ "Eligibility: Must have worked 80 days in the last 12 months.", "Note: Can begin leave up to 8 weeks before expected delivery." ] },
+        { "heading": "h. Compensatory Off (Comp-Off)", "badge": "NEW", "points": [ "Earning: If explicitly requested to work by management on a Sunday or Public Holiday.", "Ratio: 1 day of work = 1 day of leave credit.", "Validity: Must be encashed/taken within 30 days of the work date.", "Overtime: General overtime does not qualify for Comp-Off." ] }
+      ]
+    },
+    {
+      "tab_id": "leave",
+      "order": 3,
+      "type": "text",
+      "title": "Application & Grievance Procedures",
+      "items": [
+        { "heading": "How to Apply", "points": [ "Use the official leave portal or email your direct manager.", "Include: Leave type, dates, and reason for absence.", "Planned leaves require written approval before the leave starts." ] },
+        { "heading": "Grievance and Escalation", "badge": "NEW", "points": [ "Step 1: Informal talk with manager within 3 days.", "Step 2: Written grievance to HR within 5 days.", "Step 3: Management final decision within 7 working days." ] }
+      ]
+    },
+    {
+      "tab_id": "wfh",
+      "order": 1,
+      "type": "text",
+      "title": "Work from Home (WFH) Policy",
+      "items": [
+        { "heading": "The Hybrid Model", "badge": "NEW", "points": [ "Daily Standup: Must join the 10:15 AM huddle via Google Meet.", "Live Connection: Employees must stay connected to the team call/voice channel throughout the day.", "Response Time: Chat responses expected within 10-15 minutes." ] },
+        { "heading": "Eligibility & Quota", "points": [ "Max Quota: 10 days per month (Subject to project load).", "Application: Request WFH via portal 3 days in advance.", "Emergency WFH: Applied on same day with proof of urgency." ] }
+      ]
+    },
+    {
+      "tab_id": "holidays",
+      "order": 1,
+      "type": "grid",
+      "title": "Official 2026 Holiday Calendar",
+      "data": [
+        { "name": "Republic Day", "date": "Jan 26, 2026", "day": "Monday", "type": "National" },
+        { "name": "Ugadi", "date": "Mar 19, 2026", "day": "Thursday", "type": "State" },
+        { "name": "Eid-ul-Fitr (Ramadan)", "date": "Apr 01, 2026", "day": "Wednesday", "type": "State" },
+        { "name": "Independence Day", "date": "Aug 15, 2026", "day": "Saturday", "type": "National" },
+        { "name": "Vinayaka Chavithi", "date": "Sep 14, 2026", "day": "Monday", "type": "State" },
+        { "name": "Gandhi Jayanti", "date": "Oct 02, 2026", "day": "Friday", "type": "National" },
+        { "name": "Dussehra", "date": "Oct 20, 2026", "day": "Tuesday", "type": "State" },
+        { "name": "Deepavali", "date": "Nov 08, 2026", "day": "Sunday", "type": "State" },
+        { "name": "Christmas", "date": "Dec 25, 2026", "day": "Friday", "type": "State" },
+        { "name": "New Year Day", "date": "Jan 01, 2026", "day": "Thursday", "type": "Optional" }
+      ]
+    },
+    {
+      "tab_id": "basic",
+      "order": 1,
+      "type": "text",
+      "title": "Attendance & Punctuality",
+      "items": [
+        { "heading": "Office Timings", "badge": "UPDATED", "points": [ "Shift: 10:00 AM to 6:00 PM.", "Late Arrival: Arrival after 10:30 AM counts as 'Late Marking'.", "Penalty: 3 Late marks in a month resulted in 0.5 Day Leave deduction.", "Early Departure: Leaving before 5:30 PM counts as 'Early Exit'. 3 exits = 0.5 Day deduction." ] },
+        { "heading": "Lunch Break", "points": [ "Duration: 1-hour window (between 1:00 PM to 2:30 PM).", "Status: Must update 'On Break' status in team communicators." ] }
+      ]
+    },
+    {
+      "tab_id": "basic",
+      "order": 2,
+      "type": "text",
+      "title": "Statutory & General Rules",
+      "items": [
+        { "heading": "The Sandwich Rule", "points": [ "Definition: If you take leave on Friday and Monday, the intervening Saturday and Sunday will be counted as leave days." ] },
+        { "heading": "Leave During Notice Period", "points": [ "Restriction: Leaves during the notice period are strictly prohibited. Any leave taken will extend the notice period or be deducted from the final settlement." ] },
+        { "heading": "Startup Statutory Note", "badge": "LEGAL", "description": "⚖️ Compliance Framework (Under 10 Employees): While we are exempted from certain EPF/ESI administrative filings until we reach 20/10 employees respectively, we fully uphold the Minimum Wages Act and Telangana S&E working hour limits.", "points": [ "PoSH Rule: HARASSMENT is zero tolerance. Contact the District Local Committee for any escalations.", "Gratuity: Becomes applicable once the head count exceeds 10." ] }
+      ]
+    },
+    {
+      "tab_id": "ethics",
+      "order": 1,
+      "type": "text",
+      "title": "Work Ethics & Professionalism",
+      "items": [
+        { "heading": "Core Conduct", "points": [ "Punctuality: At desk by 10:00 AM.", "Communication: Use professional tone in emails and Slack/WhatsApp.", "Respect: Any form of discrimination or personal attacks results in immediate disciplinary action.", "Confidentiality: Strict NDA applies to all client code and data." ] },
+        { "heading": "Operational Ethics", "points": [ "Ownership: If you break it, fix it. If you're stuck, ask.", "Visibility: Keep your task status updated on Jira/Project boards.", "Availability: No ghosting during working hours." ] }
+      ]
+    },
+    {
+      "tab_id": "projects",
+      "order": 1,
+      "type": "text",
+      "title": "Project Lifecycle & Workflow",
+      "items": [
+        { "heading": "Task Ownership", "badge": "NEW", "points": [ "One task = One Owner. No shared responsibility for bugs.", "Blockers: Must be reported within 1 hour of occurrence.", "Deadline: If a task cannot be finished by EOD, notify management by 4:00 PM." ] },
+        { "heading": "Submission Standards", "points": [ "Self-Review: Every PR/feature must be self-tested against edge cases.", "Documentation: Code comments and readme updates are part of the 'Definition of Done'.", "Handover: Before going on leave, a written handover must be sent and acknowledged by the peer." ] }
+      ]
+    },
+    {
+      "tab_id": "contact",
+      "order": 1,
+      "type": "contact_list",
+      "title": "Support & Escalation Directory",
+      "data": [
+        { "role": "HR & Payroll", "name": "Anil Sharma", "phone": "9700293176", "email": "forpeople.up@gmail.com" },
+        { "role": "Tech Ops & Infrastructure", "name": "Ranjith Reddy", "phone": "8341911134", "email": "updigitalservices.co@gmail.com" },
+        { "role": "Management & Strategy", "name": "Chaithanya", "phone": "8297084950", "email": "contact@teamup.ink" }
+      ]
+    }
+  ]
+}

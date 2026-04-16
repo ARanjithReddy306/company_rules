@@ -1,0 +1,569 @@
+/* General Styles */
+body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: Montserrat, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #262626;
+  background-color: #f3f3ef;
+  line-height: 1.6;
+}
+
+/* Header */
+
+#introduction {
+  padding: 10px 15px;
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 0 25px 25px 25px;
+}
+
+.rules {
+  width: 100%;
+}
+
+.rules section {
+  margin: 40px 0px 0px 0px;
+}
+
+h1,
+h2,
+h3 {
+  color: #e4473c;
+  font-family: "Oswald", serif;
+}
+h2 {
+  font-size: 1.5em;
+  line-height: 1.15;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2em;
+  line-height: 1;
+}
+h3 {
+  margin: 0px 0 0px 20px;
+}
+
+p,
+li {
+  font-family: "Space Grotesk", serif;
+  line-height: 2;
+}
+
+.sub {
+  font-family: "Corinthia", serif;
+  font-weight: 700;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+ul {
+  margin: 10px 0 10px 20px;
+  list-style-type: square;
+}
+li {
+  margin-bottom: 10px;
+}
+
+/* Tabs */
+
+.tab-content {
+  display: none;
+  animation: fadeIn 0.5s;
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Badges & UI Elements */
+.badge {
+  display: inline-block;
+  font-size: 0.65em;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 4px;
+  vertical-align: middle;
+  margin-left: 10px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: white;
+}
+.badge-updated { background-color: #f5a623; }
+.badge-new { background-color: #ef4444; }
+
+.compliance-box {
+  background-color: #fffbeb;
+  border-left: 4px solid #f59e0b;
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+  border-radius: 4px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.95rem;
+  color: #451a03;
+  line-height: 1.6;
+}
+
+.procedure-section {
+  background-color: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-top: 2rem;
+}
+
+.procedure-section h2 {
+  color: #1a1a1a;
+  border-bottom: 2px solid #e4473c;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 1.5rem;
+}
+
+
+/* Table Styles */
+.summary-table-container {
+  overflow-x: auto;
+  margin: 20px 0 40px 0;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.95rem;
+}
+
+.summary-table th,
+.summary-table td {
+  padding: 15px 20px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.summary-table th {
+  background-color: #f8f9fa;
+  color: #e4473c;
+  font-family: "Oswald", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.summary-table tr:last-child td {
+  border-bottom: none;
+}
+
+.summary-table tr:hover {
+  background-color: #fcfcfc;
+}
+
+.summary-table .type-cell {
+  font-weight: 700;
+  color: #262626;
+}
+
+.summary-table .days-cell {
+  font-weight: 600;
+  color: #e4473c;
+}
+
+/* Holiday UI Styles */
+.holiday-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.holiday-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border-left: 6px solid #e4473c;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  min-height: 120px;
+}
+
+.holiday-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.holiday-date {
+  font-family: "Oswald", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 5px;
+  letter-spacing: 0.5px;
+}
+
+.holiday-name {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+  line-height: 1.3;
+}
+
+.holiday-day {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.8rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-top: auto;
+}
+
+/* Card Type Colors */
+.holiday-card.national { border-left-color: #e4473c; }
+.holiday-card.national .holiday-date { color: #e4473c; }
+
+.holiday-card.state { border-left-color: #f59e0b; }
+.holiday-card.state .holiday-date { color: #f59e0b; }
+
+.holiday-card.optional { border-left-color: #16a34a; }
+.holiday-card.optional .holiday-date { color: #16a34a; }
+
+
+.holiday-type-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 0.7rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.type-mandatory { background: #fee2e2; color: #ef4444; }
+.type-fixed { background: #fef3c7; color: #d97706; }
+.type-optional { background: #f0fdf4; color: #16a34a; }
+
+.holiday-section-header {
+  margin-top: 40px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #eee;
+  font-family: "Oswald", sans-serif;
+  font-size: 1.4rem;
+  color: #262626;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  background-color: #e4473c;
+  color: white;
+  padding: 10px;
+}
+
+/* Scroll to Top Button */
+#scroll-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 10px;
+  height: 50px;
+  width: 50px;
+  background-color: #e4473c;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+  font-size: 18px;
+  z-index: 1000;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .container {
+    display: flex;
+    justify-content: center;
+    padding: 0 25px 25px 25px;
+  }
+
+  #introduction {
+    padding: 10px 15px;
+  }
+  .rules {
+    width: 100%;
+  }
+  h3 {
+    margin: 0px 0 0px 10px;
+  }
+  ul {
+    margin: 10px 0 10px 10px;
+  }
+
+  #scroll-to-top {
+    height: 30px;
+    width: 30px;
+    font-size: 14px;
+    padding: 5px;
+  }
+}
+.top-nav {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+  background-color: transparent;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  z-index: 100;
+}
+
+.top-nav .nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 2.2rem;
+  font-family: "Varela Round", sans-serif;
+  font-weight: 800;
+  color: #262626;
+  letter-spacing: -0.5px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  margin: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #888;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.nav-active {
+  color: #262626;
+}
+
+.btn-primary {
+  background-color: #000;
+  color: #fff;
+  padding: 10px 25px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 400px;
+  background: url("https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=2069")
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: -100px; /* pull container over the hero */
+  margin-top: 0; /* navbar removed */
+}
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 900px;
+  padding: 0 30px;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 900px;
+  padding: 0 40px;
+}
+
+.hero-title {
+  font-size: 2.8rem;
+  color: #ffffff;
+  letter-spacing: 1px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  color: #f0f0f0;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 300;
+}
+
+.hero-subtitle {
+  color: #f3f3ef;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 300;
+}
+
+/* Layout */
+.main-layout {
+  display: flex;
+  gap: 60px;
+  background: white;
+  width: 90%;
+  max-width: 1400px;
+  padding: 4rem;
+  border-radius: 8px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 2;
+  margin-top: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 0 0 250px;
+  position: sticky;
+  top: 120px;
+  align-self: flex-start;
+}
+.sidebar-title {
+  font-size: 0.9rem;
+  color: #888;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+  margin-top: 0;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eaeaea;
+}
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.sidebar-menu li {
+  margin: 0;
+}
+
+/* Overriding old tab buttons for sidebar */
+.tab-button {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 12px 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: "Montserrat", sans-serif;
+}
+.tab-button:hover {
+  color: #262626;
+}
+.tab-button.active {
+  color: #e4473c;
+  font-weight: 600;
+}
+
+/* Content Area */
+.content-area {
+  flex: 1;
+  min-width: 0; /* flex bug fix */
+  padding-left: 20px;
+  border-left: 1px solid #eaeaea;
+}
+
+/* Custom spacing for content header */
+.content-header h1 {
+  font-size: 2.2rem;
+  color: #262626;
+  font-family: inherit;
+  font-weight: 700;
+}
+
+.content-header #introduction {
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Adjust old styles to fit new layout */
+@media (max-width: 900px) {
+  .main-layout {
+    flex-direction: column;
+    width: 95%;
+    padding: 2rem;
+    gap: 30px;
+  }
+  .sidebar {
+    flex: auto;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+  }
+  .content-area {
+    padding-left: 0;
+    border-left: none;
+  }
+  .top-nav .nav-links,
+  .top-nav .nav-actions {
+    display: none;
+  }
+}
